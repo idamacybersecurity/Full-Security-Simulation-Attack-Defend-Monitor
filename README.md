@@ -70,7 +70,7 @@ cowrie.json
 ### Evidence
 
 <p align="center">
-    <img src="image3.png">
+    <img src="image3a.png">
 </p>
 ---
 
